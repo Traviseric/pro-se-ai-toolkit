@@ -1,0 +1,45 @@
+# Deadlines — [Case Name]
+
+Master deadline tracker. Update after every filing, every order, every scheduling change. Your AI agent should reference this every session.
+
+> Convert relative dates ("Thursday", "next week") to absolute dates (`YYYY-MM-DD`) when recording. Relative dates rot.
+
+---
+
+## Active Deadlines
+
+| Due date | Event / Filing required | Source rule | Status | Notes |
+|---|---|---|---|---|
+| YYYY-MM-DD | Response to [Motion X] | [Rule, e.g., C.R.C.P. 121 § 1-15(1)] | PENDING | [link to draft] |
+| YYYY-MM-DD | Discovery responses due | [Rule] | PENDING | |
+| YYYY-MM-DD | Pretrial conference | [Court order date] | CONFIRMED | |
+| YYYY-MM-DD | Trial / final hearing | [Court order] | CONFIRMED | |
+
+## Recurring Deadlines
+
+| Cadence | Event | Notes |
+|---|---|---|
+| 14 days | Status check on outstanding motions | |
+| 30 days | Review of automatic extensions / scheduling | |
+
+## Past Deadlines (For Audit)
+
+| Date completed | Event | Status | Notes |
+|---|---|---|---|
+| YYYY-MM-DD | [Filed Motion Y] | DONE | confirmation: [number] |
+
+---
+
+## Deadline-Adjacent Risks
+
+Things that can change your deadlines without notice:
+
+- **Scheduling order amendments** — review every order from the court
+- **Stipulated extensions** — confirm in writing with opposing counsel
+- **Holidays / weekend rolls** — most jurisdictions extend deadlines that fall on weekends or holidays to the next business day; verify your jurisdiction's rule
+- **Service vs. filing date** — know which one starts your response clock
+- **E-filing system outages** — court-imposed deadlines usually still apply; check the court's outage notice policy
+
+## Notes
+
+[Anything case-specific that affects deadline calculation. Statute of limitations dates. Continuance history. Any prior orders that modified default deadlines.]

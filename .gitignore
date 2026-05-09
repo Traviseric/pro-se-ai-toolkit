@@ -1,0 +1,41 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Credentials — NEVER commit these
+*.env
+.env
+.env.*
+!.env.example
+credentials.json
+*credentials.json
+*token.pickle
+*token.json
+gmail_*.json
+gmail_*.pickle
+
+# User case data — anyone using this toolkit should also gitignore their case folder
+# This repo doesn't have case data, but a defensive include in case someone forks
+MyCase/
+my-case/
+case-data/
+_CITATION_SOURCES/saved_sources/*.pdf
+_CITATION_SOURCES/saved_sources/*.html
+
+# Build / dist
+node_modules/
+dist/
+build/

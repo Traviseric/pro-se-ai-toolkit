@@ -1,0 +1,61 @@
+# .claudeignore for a pro se case folder
+# Tells your AI agent which files to skip when searching/reading the case folder.
+# This file should NOT be modified — the rules below protect agent context efficiency
+# and prevent agent confusion from binary files.
+
+# Binary files — agent can't read these efficiently; convert to .md if needed
+**/*.pdf
+**/*.docx
+**/*.xlsx
+**/*.pptx
+**/*.zip
+**/*.tar.gz
+
+# Saved source PDFs — agent should read .txt or .md versions instead
+_CITATION_SOURCES/**/*.pdf
+_CITATION_SOURCES/**/*.html
+3_EXHIBITS/**/*.pdf
+3_EXHIBITS/**/*.docx
+
+# Image / scan files
+**/*.jpg
+**/*.jpeg
+**/*.png
+**/*.tiff
+**/*.tif
+
+# Audio / video
+**/*.mp3
+**/*.mp4
+**/*.wav
+**/*.mov
+
+# Old / archived materials
+ARCHIVE/
+archive/
+historical/
+old/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Credentials — should NEVER be in a case folder, but defensive include
+.env
+.env.*
+credentials.json
+*credentials.json
+*token.pickle
+*token.json
+
+# Lock files / dependencies (in case the case folder includes scripts)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+package-lock.json
+yarn.lock
+poetry.lock

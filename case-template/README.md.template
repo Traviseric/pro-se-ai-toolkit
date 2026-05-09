@@ -1,0 +1,75 @@
+# [Your Case Name]
+
+This folder contains all materials for [Your Case Name], organized for AI-assisted pro se case work using the [pro-se-ai-toolkit](https://github.com/Traviseric/pro-se-ai-toolkit) protocol.
+
+> ⚠️ **Private folder.** This folder contains case-specific content. Do not commit it to a public repository. The toolkit's `.claudeignore` already excludes most case data; verify before any push.
+
+---
+
+## Folder Structure
+
+```
+[your-case]/
+├── README.md           # This file
+├── CLAUDE.md           # Agent pin — case caption, deadlines, verification rules
+├── 1_FILED/            # Filed papers (immutable — only update after re-filing)
+├── 2_MOTIONS/          # In-progress drafts
+│   └── <motion-name>/
+│       ├── motion.md
+│       └── _CITATION_SOURCES/
+│           ├── citation_manifest.csv
+│           ├── fact_claim_manifest.csv
+│           ├── CITATION_VERIFICATION_REPORT.md
+│           └── saved_sources/
+├── 3_EXHIBITS/         # Evidence — original copies and exhibit-formatted versions
+└── deadlines/          # Calendar, deadline tracker
+```
+
+---
+
+## Workflow
+
+### Drafting a new motion
+
+1. Create folder: `2_MOTIONS/<motion-name>/`
+2. Copy templates:
+   - `templates/citation_manifest.csv` → `_CITATION_SOURCES/citation_manifest.csv`
+   - `templates/fact_claim_manifest.csv` → `_CITATION_SOURCES/fact_claim_manifest.csv`
+   - `templates/CITATION_VERIFICATION_REPORT.md` → `_CITATION_SOURCES/CITATION_VERIFICATION_REPORT.md`
+3. Have your AI agent draft the motion in `motion.md`.
+4. For every cite the agent uses, run the citation verification gate. See `docs/CITATION_VERIFICATION_GATE.md` in the toolkit.
+5. Run the pre-filing checklist. See `docs/PRE_FILING_CHECKLIST.md`.
+6. Convert `motion.md` to DOCX/PDF only after the gate passes.
+7. Move to `1_FILED/` after submission.
+
+### Filing-day routine
+
+1. Confirm the verification report shows `PASS` for every cite.
+2. Run `scripts/run_pre_filing_gate.ps1` (PowerShell) for a mechanical check.
+3. Read the filing front-to-back, out loud, once.
+4. Submit.
+5. Save the e-filing confirmation number in the motion folder.
+6. Move motion folder from `2_MOTIONS/` to `1_FILED/`.
+7. Update `CLAUDE.md` "Current Focus" if the filing changes active threads.
+
+---
+
+## Privacy
+
+This folder may contain:
+
+- Real party names, case numbers, addresses
+- Real witness statements and contact info
+- Financial records and account numbers
+- Communications subject to confidentiality
+- Strategy documents
+
+**Do not commit any of this to a public repo.** The toolkit's verification system runs locally; the source code in `scripts/` is public, but the data is yours.
+
+---
+
+## Help
+
+- Toolkit documentation: https://github.com/Traviseric/pro-se-ai-toolkit
+- Disclaimer (read first): https://github.com/Traviseric/pro-se-ai-toolkit/blob/main/DISCLAIMER.md
+- Consulting: https://traviseric.com

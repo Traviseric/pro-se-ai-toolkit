@@ -1,0 +1,69 @@
+# Case Pin: [YOUR CASE NAME — e.g., Smith v. Jones]
+
+> Replace `[bracketed]` placeholders below with your case's actual values. Keep this file under 100 lines (60 is better). Long CLAUDE.md files burn context tokens every session.
+
+## Case Caption
+- **Case number:** [e.g., 2024CV12345]
+- **Court:** [e.g., District Court, County of Denver, Colorado]
+- **Division / Courtroom:** [e.g., Division 7]
+- **Judge / Magistrate:** [e.g., Hon. Jane Smith]
+- **Parties:**
+  - [Party 1] (Plaintiff / Petitioner / Movant)
+  - [Party 2] (Defendant / Respondent)
+- **Your role:** [Pro se Petitioner / Pro se Respondent]
+- **Opposing counsel:** [Name, firm, address, email] *(if represented)*
+
+## Jurisdiction & Rules
+- **Procedural rules:** [e.g., Colorado Rules of Civil Procedure (C.R.C.P.)]
+- **Evidence rules:** [e.g., Colorado Rules of Evidence (C.R.E.)]
+- **Local rules:** [e.g., Denver District Court local rules of practice]
+- **Filing system:** [your jurisdiction's e-filing system, e.g., its name and login URL]
+
+## Lookup Table
+| Concept | Files | Search Terms |
+|---------|-------|--------------|
+| Filed papers | `1_FILED/` | filing, motion, response |
+| In-progress motions | `2_MOTIONS/` | draft, pending |
+| Exhibits / evidence | `3_EXHIBITS/` | exhibit, evidence, trial prep |
+| Citation sources | `_CITATION_SOURCES/saved_sources/` | opinions, hashes, manifests |
+| Deadlines | `deadlines/` | calendar, due date, response time |
+| Verification reports | `2_MOTIONS/<motion>/_CITATION_SOURCES/CITATION_VERIFICATION_REPORT.md` | gate, manifest, verified |
+
+## Key Deadlines
+| Date | Event | Status |
+|------|-------|--------|
+| [YYYY-MM-DD] | [Response to Motion X due] | [Pending / Done] |
+| [YYYY-MM-DD] | [Hearing on Motion Y] | [Confirmed / Pending] |
+| [YYYY-MM-DD] | [Discovery cutoff] | [Pending] |
+| [YYYY-MM-DD] | [Trial / final hearing] | [Pending] |
+
+## Theory of the Case
+[One paragraph: what you're trying to accomplish and why. The agent uses this to keep arguments aligned with your goal across sessions.]
+
+## Verification Rules (Mandatory)
+This case follows the [pro-se-ai-toolkit](https://github.com/Traviseric/pro-se-ai-toolkit) verification protocol. Before any motion or brief is filed:
+
+1. **Citation gate complete.** Every cite has a saved source in `_CITATION_SOURCES/saved_sources/`, a SHA-256 hash recorded in `citation_manifest.csv`, and a passing entry in `CITATION_VERIFICATION_REPORT.md`.
+2. **Quote verification.** Every quote in quotation marks was copy-pasted from the saved opinion text. Not retyped from memory or AI summary.
+3. **Subsequent history.** Every case cite passed Layer 5+ check (or has documented `BACKGROUND_ONLY` status).
+4. **Pre-filing checklist.** Run [PRE_FILING_CHECKLIST](https://github.com/Traviseric/pro-se-ai-toolkit/blob/main/docs/PRE_FILING_CHECKLIST.md) before submission.
+5. **Blind cross-check** for high-stakes filings — see [BLIND_CROSS_CHECK_PROTOCOL](https://github.com/Traviseric/pro-se-ai-toolkit/blob/main/docs/BLIND_CROSS_CHECK_PROTOCOL.md).
+
+**No filing leaves this folder until the gate passes.** This is non-negotiable.
+
+## Conventions
+- Markdown for drafts. Convert to DOCX/PDF only at filing time.
+- File naming: `YYYY-MM-DD_short_description.md`.
+- Quotes from cases: pin cite required. Pin cite must point to the page or paragraph where the quote actually appears in the saved opinion text.
+- AI provenance: note in the verification report whether each cite came from an AI suggestion or your own research.
+
+## Current Focus
+[What's actively being worked on. Update this every session.]
+
+## Personal Knowledge Boundaries
+[Note things only you know — facts, timeline events, conversations — so the agent doesn't fabricate them. The agent should ask you, not guess, when these come up.]
+
+## Related Resources
+- **Toolkit:** https://github.com/Traviseric/pro-se-ai-toolkit
+- **Best practices for AI agents:** https://github.com/Traviseric/best-practices
+- **CourtListener:** https://www.courtlistener.com/
